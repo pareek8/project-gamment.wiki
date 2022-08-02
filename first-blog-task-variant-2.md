@@ -30,7 +30,7 @@ Furthermore, cloud platforms provide other benefits, such as data migration, acc
 
 To be able to focus on preparing quality meals, it would be convenient if someone else provided you with the necessary ingredients.
 
-## How to get started with cloud GPU?
+## Using Cloud GPU: A starting point.
 
 With cloud platforms designing more intuitive and user-friendly interfaces, getting started with cloud GPUs is getting easier.
 
@@ -46,43 +46,60 @@ Choosing the right cloud GPU platform for personal and business computing can be
 
 A cloud GPU platform should be chosen based on the specs of its GPU instances, its infrastructure, design, pricing, availability and customer support. Plans should be chosen according to the use case, data size, budget and workload.
 
-The following are the best cloud GPU platforms for your personal and business use.
+you should also consider the following GPU factors while choosing a cloud GPU platform for AI and ML operations:
 
-* ### [Tencent Cloud](https://intl.cloud.tencent.com/)
---insert image--
+### Ability to interconnect GPUs
 
-A variety of rendering instances are offered by the Tencent cloud which utilizes GPUs such as the NVIDIA A10, TESLA T4, Tesla P4, Tesla T40, Tesla V100 and INTEL SG1 providing fast stable and elastic cloud GPU computing. Services are available in the China and Singapore regions of Asia.
+GPU interconnection goes hand in hand with the scalability factor of your implementation. Some cloud platforms also provide consumer-grade GPUs which usually do not support interconnection
 
-Tencent cloud GPU instances namely GN6s, GN7, GN8, GN10X and GN10XP support AI, deep learning training and inference. With their virtual private cloud, you can launch pay-as-you-go instances that are connected to other services at no extra cost.
+### Supporting software
 
-The platform supports up to 256GB of memory size and costs between $1.72/hr to $13.78/hr for GPU-enabled services depending upon the requirement of resources.
+NVIDIA GPUs offer the best support for machine learning libraries and common frameworks, such as PyTorch and TensorFlow.In addition to GPU accelerated libraries, NVIDIA's CUDA toolkit includes a C and C++ compiler and runtime, optimization and debugging tools. You can start right away without worrying about building custom integrations.
 
-* ### [Genesis Cloud](https://www.genesiscloud.com/?utm_source=googleads&utm_medium=search&utm_campaign=usa)
---insert image--
+### Liscencing
 
-The Genesis cloud provides high-performance cloud GPUs for machine learning, visual processing and other high-performance computing workloads.
+Nvidia's guidance about using certain chips in data centres is another factor to consider. Data centres may face some restrictions on the use of CUDA software with consumer GPUs due to a licensing update in 2018. This is another reason to use production-grade GPUs for your AI and ML workloads.
 
-They accelerate computing with GPUs such as the Nvidia GeForce RTX 3090, RTX 3080, RTX 3060 Ti, and GTX 1080 in their cloud instances.
+### Data parallelism
 
-With its simple interface and comparatively lower prices, it is one of the most popular platforms for similar resources. Additionally, they offer a public API and support for PyTorch and TensorFlow frameworks, as well as free credits upon sign-up.
+Consider the amount of data that needs to be processed by your algorithms. GPUs capable of multi-GPU training are recommended if datasets will be large. In order to enable efficient distributed training, make sure that the servers can communicate very fast with each other and with the storage components.
 
-192GB of memory and 80GB of disk storage are available at both on-demand and long-term prices.
+### Memory use
 
-* ### [Lambda Labs Cloud](https://lambdalabs.com/service/gpu-cloud)
---insert image--
+Do you plan to model large data sets? If so you should invest in GPUs with relatively large memory.
 
-Lambda labs offer cloud instances for various use-cases like AI applications, training and scaling deep learning from a single machine to numerous virtual machines.
+### Performance of the GPU
 
-The virtual machines come preinstalled with major deep learning frameworks, CUDA drivers and access to a dedicated  Jupyter notebook. The instances can be accessed via the web terminal in the cloud dashboard or by directly using the provided SSH keys.
+If your usage involves debugging and development. You won't need the most powerful GPUs in this case, but strong GPUs are necessary for tuning models in long runs, they accelerate the training times and save you the hassle of waiting hours or even days to run models.
 
-With up to 10 GB/s of inter-node bandwidth, they offer several pricing options, including on-demand pricing and reserved pricing instances for up to 3 years.
+## Best GPUs for Large Scale AI and ML workloads
 
-Tesla V100s, NVIDIA RTX 6000s, and Quadro RTX 6000s are among the GPU instances available on the platform.
+NVIDIA has been the leading provider of both consumer and production-grade GPUs for a long time, almost all players in the cloud GPU game provide NVIDIA GPUs in their offerings.
 
-The prices range between $1.25/Hr and $6.80/Hr.
+Some of the best GPUs for heavy AI/ML workloads are:
 
-* ### [IBM Cloud GPU](https://www.ibm.com/cloud)
---insert image--
+#### NVIDIA Tesla A2
+
+#### NVIDIA A30
+
+#### NVIDIA Tesla A100
+
+#### NVIDIA Tesla K80
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
